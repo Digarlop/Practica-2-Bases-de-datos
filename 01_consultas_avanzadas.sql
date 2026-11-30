@@ -48,7 +48,7 @@ ORDER BY unidades_totales DESC;
 -- BLOQUE 2: MÚLTIPLES TABLAS Y JOIN (INCLUYENDO 3 O MÁS TABLAS)
 -- -----------------------------------------------------------------------------
 
--- [CONSULTA 3] (JOIN con 4 tablas)
+-- [CONSULTA 3] (JOIN con 3 tablas)
 -- Enunciado: Generar la planificación semanal de entrenamientos, indicando la categoría del equipo,
 -- día de la semana, intervalo horario (inicio y fin) y nombre del campo o instalación asignada.
 -- Utilidad práctica: Herramienta muy importante para los coordinadores de instalaciones para evitar solapamientos de 

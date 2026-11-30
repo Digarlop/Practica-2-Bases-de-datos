@@ -9,17 +9,17 @@
 -- Utilidad práctica: Permite a la directiva identificar qué categorías deportivas generan más beneficios.
 
 SELECT 
-    e.categoria AS categoria_equipo, -- La categoría del equipo
-    COUNT(c.id_cuota) AS total_cuotas_cobradas, -- Número de cuotas pagadas
-    AVG(c.importe) AS cuota_media_euros, -- Cuota media por categoría
-    SUM(c.importe) AS total_recaudado_euros -- Total recaudado en euros por categoría
+    e.categoria AS categoria_equipo,
+    COUNT(c.id_cuota) AS total_cuotas_cobradas,
+    AVG(c.importe) AS cuota_media_euros,
+    SUM(c.importe) AS total_recaudado_euros
 FROM equipo e
 JOIN jugador j ON e.id_equipo = j.id_equipo
 JOIN cuota c ON j.dni = c.dni_jugador
 WHERE c.pagada = TRUE
-GROUP BY e.categoria -- Agrupamos por categoría de equipo
-HAVING AVG(c.importe) >= 20.00 AND COUNT(c.id_cuota) >= 1 -- Dejamos las que tengan un importe mayor o igual a 20 y al menos 1 cuota
-ORDER BY total_recaudado_euros DESC; -- Ordenamos de mayor a menor recaudación
+GROUP BY e.categoria
+HAVING AVG(c.importe) >= 20.00 AND COUNT(c.id_cuota) >= 1
+ORDER BY total_recaudado_euros DESC;
 
 
 -- [CONSULTA 2]

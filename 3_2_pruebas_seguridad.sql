@@ -1,7 +1,4 @@
 -- Comprobamos qué puede hacer cada usuario del club.
--- Abrir este archivo como postgres, en G1T2_Tarea2.
--- No ejecutar todo junto: seleccionar cada prueba y pulsar F5.
--- SET ROLE nos permite probar los permisos desde esta misma conexión.
 
 -- 1. Administración consulta las cuotas. Seleccionar estas tres instrucciones.
 -- Deben mostrarse las cuotas y el usuario activo.
